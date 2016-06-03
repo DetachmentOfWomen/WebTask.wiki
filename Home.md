@@ -3,3 +3,5 @@
 (https://github.com/DetachmentOfWomen/WebTask/blob/master/task3/%E9%A1%B9%E7%9B%AE%E9%9C%80%E6%B1%82%E6%96%87%E6%A1%A3.md)
 * [Task4 建模]
 (https://github.com/DetachmentOfWomen/WebTask/blob/master/task4/%E5%BB%BA%E6%A8%A1%E6%8A%A5%E5%91%8A.md)
+* [Task5 应用架构]
+(https://github.com/DetachmentOfWomen/WebTask/blob/master/task5/%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.md)
