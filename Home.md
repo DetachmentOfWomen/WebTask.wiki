@@ -5,3 +5,5 @@
 (https://github.com/DetachmentOfWomen/WebTask/blob/master/task4/%E5%BB%BA%E6%A8%A1%E6%8A%A5%E5%91%8A.md)
 * [Task5 应用架构]
 (https://github.com/DetachmentOfWomen/WebTask/blob/master/task5/%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.md)
+* [进度展示]
+(https://github.com/DetachmentOfWomen/WebTask/blob/master/task5/%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.md)
